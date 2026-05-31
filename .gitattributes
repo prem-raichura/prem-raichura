@@ -1,2 +1,5 @@
 # Drawn by scripts, not edited by hand
 asset/*.svg linguist-generated
+
+# Same line endings on every system
+* text=auto eol=lf
