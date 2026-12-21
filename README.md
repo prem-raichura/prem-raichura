@@ -4,8 +4,6 @@
 
 **Full-Stack Developer&nbsp; ·&nbsp; AI / ML Researcher&nbsp; ·&nbsp; DevOps & MLOps**
 
-<sub>Porbandar, India</sub>
-
 [Portfolio](https://premraichura.me) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/prem-raichura) &nbsp;·&nbsp; [GitHub](https://github.com/prem-raichura) &nbsp;·&nbsp; [ORCID](https://orcid.org/0009-0000-4289-1276) &nbsp;·&nbsp; [Email](mailto:premraichura7@gmail.com)
 
 <br>
