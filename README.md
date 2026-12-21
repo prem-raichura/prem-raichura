@@ -20,7 +20,7 @@
 
 ## Research
 
-<sub>**5 contributions** &nbsp;·&nbsp; 1 published &nbsp;·&nbsp; 2 accepted &nbsp;·&nbsp; 2 under review</sub>
+<sub>**6 contributions** &nbsp;·&nbsp; 3 published &nbsp;·&nbsp; 1 accepted &nbsp;·&nbsp; 2 under review</sub>
 
 <br>
 
@@ -30,15 +30,21 @@
 
 <br>
 
-![Accepted](https://img.shields.io/badge/ACCEPTED-3F3F46?style=flat-square) &nbsp; **SecureSamvaad — Multimodal Fusion for Real-Time Telecom Fraud Detection**
+![Published](https://img.shields.io/badge/PUBLISHED-B45309?style=flat-square) &nbsp; **[SecureSamvaad](https://ieeexplore.ieee.org/document/11822839) — Multimodal Fusion for Real-Time Telecom Fraud Detection**
 <br>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Multimodal ML · false-positive reduction &nbsp;—&nbsp; *Intl. Conf. on Converging Intelligence 2026*</sub>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp; Multimodal ML · false-positive reduction &nbsp;—&nbsp; *IEEE Xplore, Intl. Conf. on Converging Intelligence 2026*</sub>
 
 <br>
 
-![Accepted](https://img.shields.io/badge/ACCEPTED-3F3F46?style=flat-square) &nbsp; **SecurePark — Real-Time Edge AI & IoT Vehicle Parking Ecosystem**
+![Published](https://img.shields.io/badge/PUBLISHED-B45309?style=flat-square) &nbsp; **[SecurePark](https://ieeexplore.ieee.org/document/11823076) — Real-Time Edge AI & IoT Vehicle Parking Ecosystem**
 <br>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Edge AI · IoT · smart-parking architecture &nbsp;—&nbsp; *Intl. Conf. on Converging Intelligence 2026*</sub>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp; Edge AI · IoT · smart-parking architecture &nbsp;—&nbsp; *IEEE Xplore, Intl. Conf. on Converging Intelligence 2026*</sub>
+
+<br>
+
+![Accepted](https://img.shields.io/badge/ACCEPTED-3F3F46?style=flat-square) &nbsp; **MSMFA — Multiscale Morphology Feature Attention for Glioblastoma Brain Tumor Classification**
+<br>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp; Medical imaging · attention mechanisms · tumor classification &nbsp;—&nbsp; *AISIGHSD 2026*</sub>
 
 <br>
 
@@ -60,7 +66,7 @@
 
 ### DevOps & Backend Developer Intern
 
-**Institute for Plasma Research (IPR), Gandhinagar** &nbsp; ![Dec 2025 – Apr 2026](https://img.shields.io/badge/Dec%202025%20%E2%80%93%20Apr%202026-B45309?style=flat-square)
+**Institute for Plasma Research (IPR), Gandhinagar** &nbsp; ![Dec 2025 – Apr 2026](https://img.shields.io/badge/Dec%202025%20%E2%80%93%20Apr%202026-B45309?style=flat-square) &nbsp; [![Certificate](https://img.shields.io/badge/Certificate-3F3F46?style=flat-square)](https://drive.google.com/file/d/1zCwhG2JUMpTN7D99G_X_sXybMJ3jhwL1/view?usp=drive_link)
 
 <sub>A Government of India autonomous research institute under the Department of Atomic Energy.</sub>
 
@@ -91,6 +97,15 @@ Selected systems shipped end-to-end:
 - **Finalist — ANRF AISEHack 2026** &nbsp;·&nbsp; fine-tuned IBM Prithvi-100M for satellite flood detection (0.703)
 - **Finalist — InnovAItion 2026** &nbsp;·&nbsp; EDITH, AI medical-imaging for early disease detection
 - **Research Grant — KSV** &nbsp;·&nbsp; ₹69,017 awarded for SecurePark (Edge AI · CV · IoT)
+
+<br>
+
+---
+
+## Certificates
+
+- **[Microsoft Azure AI Foundations](https://drive.google.com/file/d/1IifLmQcEEblyv0XJfWvPhMn-Tv-UGl4P/view?usp=drive_link)** &nbsp;·&nbsp; Microsoft
+- **[Presenter — SecureSamvaad (ICCI 2026)](https://drive.google.com/file/d/1VFrMLVmOFxsXUAf-TMaVpvPmVhJnfWGp/view?usp=drive_link)** &nbsp;·&nbsp; Intl. Conf. on Converging Intelligence
 
 <br>
 
