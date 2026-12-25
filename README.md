@@ -27,35 +27,33 @@
 
 <br>
 
-**[1]** &nbsp; P. Raichura, *"TrafficEye — Intelligent Traffic Optimization Using Deep Learning,"* in **IEEE Xplore · AIMV**, 2025. &nbsp; <sub>_published_</sub>
+**[1]** &nbsp; Z. Vachhani, R. Thakar, C. Padh, **P. Raichura**, H. Trivedi, *"TrafficEye: Intelligent Traffic Optimization Using Deep Learning Approach,"* in **[IEEE AIMV](https://ieeexplore.ieee.org/document/11203522)**, 2025. &nbsp; <sub>_published_</sub>
 
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; YOLOv5s on IITM-HeTra for real-time traffic flow analysis.</sub>
-
-<br>
-
-**[2]** &nbsp; P. Raichura, *"SecureSamvaad — Multimodal Fusion for Real-Time Telecom Fraud Detection,"* in **[IEEE CICON](https://ieeexplore.ieee.org/document/11822839)**, 2026. &nbsp; <sub>_published_</sub>
-
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Multimodal architecture reducing false positives in production fraud pipelines.</sub>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp; YOLOv5s on the IITM-HeTra dataset.</sub>
 
 <br>
 
-**[3]** &nbsp; P. Raichura, *"SecurePark — Real-Time Edge AI & IoT Vehicle Parking Ecosystem,"* in **[IEEE CICON](https://ieeexplore.ieee.org/document/11823076)**, 2026. &nbsp; <sub>_published_</sub>
+**[2]** &nbsp; **P. Raichura**, C. Padh, H. Trivedi, *"SecureSamvaad: A Multimodal Fusion Approach For Real-Time Telecom Fraud Detection,"* in **[IEEE CICON](https://ieeexplore.ieee.org/document/11822839)**, 2026. &nbsp; <sub>_published_</sub>
 
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Edge inference for parking-availability and vehicle recognition at the edge.</sub>
-
-<br>
-
-**[4]** &nbsp; P. Raichura, *"MSMFA — Multiscale Morphology Feature Attention for Glioblastoma Brain-Tumor Classification,"* in **AISIGHSD**, 2026. &nbsp; <sub>_accepted_</sub>
-
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Attention-driven classification across MRI modalities.</sub>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp; Multimodal ML, false-positive reduction.</sub>
 
 <br>
 
-**[5]** &nbsp; P. Raichura, *"PharmaADR-AI — Explainable Ensemble ML for Opioid Adverse Drug Reaction Prediction,"* **Elsevier · Computational Toxicology**, 2026. &nbsp; <sub>_in review_</sub>
+**[3]** &nbsp; P. Kumar, C. Padh, **P. Raichura**, D. Darji, H. Bhatt, K. Darji, H. Trivedi, *"SecurePark: Real Time Edge AI and IOT Based Vehicle Parking Ecosystem,"* in **[IEEE CICON](https://ieeexplore.ieee.org/document/11823076)**, 2026. &nbsp; <sub>_published_</sub>
+
+<sub>&nbsp;&nbsp;&nbsp;&nbsp; Edge AI, IoT, smart-parking architecture.</sub>
 
 <br>
 
-**[6]** &nbsp; P. Raichura, *"Face-Swapping Deepfake Detection — A Survey & Case-Based Analysis,"* **MDPI · Multimedia Tools and Applications**, 2026. &nbsp; <sub>_in review_</sub>
+**[4]** &nbsp; *"MSMFA: Multiscale Morphology Feature Attention For Glioblastoma Brain Tumor Classification,"* in **AISIGHSD**, 2026. &nbsp; <sub>_accepted_</sub>
+
+<br>
+
+**[5]** &nbsp; *"PharmaADR-AI: Explainable Ensemble ML for Opioid Adverse Drug Reaction Prediction,"* **Computational Toxicology**. &nbsp; <sub>_under review_</sub>
+
+<br>
+
+**[6]** &nbsp; *"Face-Swapping Deepfake Detection: A Survey & Case-Based Analysis,"* **Multimedia Tools and Applications**. &nbsp; <sub>_under review_</sub>
 
 <br>
 
@@ -82,11 +80,25 @@
 
 <br>
 
+## Engineering
+
+<br>
+
+- **Vehicle Density & Detection** &nbsp;·&nbsp; real-time traffic monitor, YOLOv5su on IITM-HeTra, **71% accuracy at 1.4 ms** inference &nbsp;·&nbsp; [repo](https://github.com/prem-raichura/Vehicle-Density-and-Detection-App)
+- **Prompt Injection Prevention** &nbsp;·&nbsp; hybrid rule + Vision Transformer AI-safety framework, **98.32% accuracy** &nbsp;·&nbsp; [repo](https://github.com/prem-raichura/Prompt-Injection-Prevention)
+- **PortOS** &nbsp;·&nbsp; production portfolio platform with Docker, Prisma, Redis, BullMQ and JWT &nbsp;·&nbsp; [repo](https://github.com/prem-raichura/Portfolio.admin)
+
+<br>
+
+---
+
+<br>
+
 ## Certificates
 
 <br>
 
-&nbsp;&nbsp; → &nbsp; [**Microsoft Azure AI Foundations**](https://drive.google.com/file/d/1IifLmQcEEblyv0XJfWvPhMn-Tv-UGl4P/view?usp=drive_link) &nbsp;·&nbsp; <sub>Microsoft · 2026</sub>
+&nbsp;&nbsp; → &nbsp; [**Microsoft Certified: Azure Fundamentals**](https://drive.google.com/file/d/1IifLmQcEEblyv0XJfWvPhMn-Tv-UGl4P/view?usp=drive_link) &nbsp;·&nbsp; <sub>Microsoft · 2026</sub>
 
 &nbsp;&nbsp; → &nbsp; [**Presenter — SecureSamvaad**](https://drive.google.com/file/d/1VFrMLVmOFxsXUAf-TMaVpvPmVhJnfWGp/view?usp=drive_link) &nbsp;·&nbsp; <sub>CICON 2026 · IEEE</sub>
 
