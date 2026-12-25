@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="100" viewBox="0 0 820 100" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13" font-weight="700">
+  <g>
+    <animate attributeName="fill"
+      values="#EAD7B7;#A8D8EA;#C8D5B9;#E8C4C4;#C8B6E2;#F5CBA7;#D4B86A;#B0D4E3;#B5A8D5;#D4A5A5;#A8C09A;#E6C79C;#9EC1CF;#CDB4DB;#C1A57B;#EAD7B7"
+      dur="45s" repeatCount="indefinite" />
+    <text x="0" y="18" xml:space="preserve"> ____  ____  _____ __  __    ____      _    ___ ____ _   _ _   _ ____      _   </text>
+    <text x="0" y="36" xml:space="preserve">|  _ \|  _ \| ____|  \/  |  |  _ \    / \  |_ _/ ___| | | | | | |  _ \    / \  </text>
+    <text x="0" y="54" xml:space="preserve">| |_) | |_) |  _| | |\/| |  | |_) |  / _ \  | | |   | |_| | | | | |_) |  / _ \ </text>
+    <text x="0" y="72" xml:space="preserve">|  __/|  _ &lt;| |___| |  | |  |  _ &lt;  / ___ \ | | |___|  _  | |_| |  _ &lt;  / ___ \</text>
+    <text x="0" y="90" xml:space="preserve">|_|   |_| \_\_____|_|  |_|  |_| \_\/_/   \_\___\____|_| |_|\___/|_| \_\/_/   \_\</text>
+  </g>
+</svg>

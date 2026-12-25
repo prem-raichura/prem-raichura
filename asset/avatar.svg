@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <circle cx="40" cy="40" r="36" fill="none" stroke-width="3">
+    <animate attributeName="stroke"
+      values="#EAD7B7;#A8D8EA;#C8D5B9;#E8C4C4;#C8B6E2;#F5CBA7;#D4B86A;#B0D4E3;#B5A8D5;#D4A5A5;#A8C09A;#E6C79C;#9EC1CF;#CDB4DB;#C1A57B;#EAD7B7"
+      dur="45s" repeatCount="indefinite" />
+  </circle>
+  <text x="40" y="47" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="22" font-weight="600" fill="#E8E3D8">PR</text>
+</svg>
