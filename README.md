@@ -44,77 +44,62 @@
 
 ## `▸ research/` <sub>&nbsp;·&nbsp; 6 contributions</sub>
 
-<details>
-<summary><b>TrafficEye</b> — Intelligent Traffic Optimization &nbsp;<sub><code>published</code> · <code>2025</code></sub></summary>
-
-<br>
-
-Deep learning for real-time traffic flow analysis using **YOLOv5s** on the **IITM-HeTra** dataset.
-
-- `task:` object-detection
-- `venue:` [IEEE Xplore / AIMV 2025](https://ieeexplore.ieee.org/)
-
-</details>
-
-<details>
-<summary><b>SecureSamvaad</b> — Multimodal Telecom Fraud Detection &nbsp;<sub><code>published</code> · <code>2026</code></sub></summary>
-
-<br>
-
-Multimodal fusion architecture reducing false positives in real-time telecom-fraud detection pipelines.
-
-- `task:` multimodal-classification
-- `venue:` [IEEE CICON 2026](https://ieeexplore.ieee.org/document/11822839) &nbsp;·&nbsp; `doi/` 11822839
-
-</details>
-
-<details>
-<summary><b>SecurePark</b> — Edge AI & IoT Parking Ecosystem &nbsp;<sub><code>published</code> · <code>2026</code></sub></summary>
-
-<br>
-
-Real-time edge inference for parking-availability and vehicle recognition at the network edge.
-
-- `task:` edge-cv
-- `venue:` [IEEE CICON 2026](https://ieeexplore.ieee.org/document/11823076) &nbsp;·&nbsp; `doi/` 11823076
-
-</details>
-
-<details>
-<summary><b>MSMFA</b> — Multiscale Morphology Feature Attention &nbsp;<sub><code>accepted</code> · <code>2026</code></sub></summary>
-
-<br>
-
-Attention-driven glioblastoma brain-tumor classification across MRI modalities.
-
-- `task:` medical-imaging
-- `venue:` AISIGHSD 2026
-
-</details>
-
-<details>
-<summary><b>PharmaADR-AI</b> — Explainable Opioid ADR Prediction &nbsp;<sub><code>in-review</code> · <code>2026</code></sub></summary>
-
-<br>
-
-Interpretable ensemble ML for pharmacovigilance and adverse-drug-reaction forecasting.
-
-- `task:` pharmacovigilance
-- `venue:` Elsevier · Computational Toxicology
-
-</details>
-
-<details>
-<summary><b>Face-Swapping Deepfake Detection</b> — A Survey &nbsp;<sub><code>in-review</code> · <code>2026</code></sub></summary>
-
-<br>
-
-State-of-the-art survey of face-swap datasets, methods, and open benchmarking challenges.
-
-- `task:` ai-safety
-- `venue:` MDPI · Multimedia Tools & Applications
-
-</details>
+<table>
+<tr>
+<td><code>published</code></td>
+<td>
+  <b>TrafficEye</b> — Intelligent Traffic Optimization<br>
+  <sub>Deep learning for real-time traffic flow analysis using YOLOv5s on IITM-HeTra.<br>
+  <code>task:</code> object-detection &nbsp; <code>venue:</code> <a href="https://ieeexplore.ieee.org/">IEEE Xplore · AIMV</a></sub>
+</td>
+<td align="right"><sub><code>2025</code><br>year</sub></td>
+</tr>
+<tr>
+<td><code>published</code></td>
+<td>
+  <b>SecureSamvaad</b> — Multimodal Telecom Fraud Detection<br>
+  <sub>Multimodal fusion reducing false positives in real-time telecom-fraud detection.<br>
+  <code>task:</code> multimodal-classification &nbsp; <code>venue:</code> <a href="https://ieeexplore.ieee.org/document/11822839">IEEE CICON</a> &nbsp; <code>doi/</code>11822839</sub>
+</td>
+<td align="right"><sub><code>2026</code><br>year</sub></td>
+</tr>
+<tr>
+<td><code>published</code></td>
+<td>
+  <b>SecurePark</b> — Edge AI & IoT Parking Ecosystem<br>
+  <sub>Real-time edge inference for parking-availability and vehicle recognition.<br>
+  <code>task:</code> edge-cv &nbsp; <code>venue:</code> <a href="https://ieeexplore.ieee.org/document/11823076">IEEE CICON</a> &nbsp; <code>doi/</code>11823076</sub>
+</td>
+<td align="right"><sub><code>2026</code><br>year</sub></td>
+</tr>
+<tr>
+<td><code>accepted</code></td>
+<td>
+  <b>MSMFA</b> — Multiscale Morphology Feature Attention<br>
+  <sub>Attention-driven glioblastoma brain-tumor classification across MRI modalities.<br>
+  <code>task:</code> medical-imaging &nbsp; <code>venue:</code> AISIGHSD</sub>
+</td>
+<td align="right"><sub><code>2026</code><br>year</sub></td>
+</tr>
+<tr>
+<td><code>in-review</code></td>
+<td>
+  <b>PharmaADR-AI</b> — Explainable Opioid ADR Prediction<br>
+  <sub>Interpretable ensemble ML for pharmacovigilance and adverse-drug-reaction forecasting.<br>
+  <code>task:</code> pharmacovigilance &nbsp; <code>venue:</code> Elsevier · Computational Toxicology</sub>
+</td>
+<td align="right"><sub><code>2026</code><br>submitted</sub></td>
+</tr>
+<tr>
+<td><code>in-review</code></td>
+<td>
+  <b>Face-Swapping Deepfake Detection</b> — A Survey<br>
+  <sub>State-of-the-art survey of face-swap datasets, methods, and open benchmarks.<br>
+  <code>task:</code> ai-safety &nbsp; <code>venue:</code> MDPI · Multimedia Tools & Apps</sub>
+</td>
+<td align="right"><sub><code>2026</code><br>submitted</sub></td>
+</tr>
+</table>
 
 ---
 
