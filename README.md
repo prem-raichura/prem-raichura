@@ -133,11 +133,11 @@ Selected systems shipped end-to-end:
 
 <br>
 
-<img width="74%" src="https://github-readme-streak-stats.herokuapp.com/?user=prem-raichura&hide_border=true&background=00000000&stroke=808080&ring=B45309&fire=B45309&currStreakLabel=B45309&sideLabels=808080&dates=808080&currStreakNum=808080&sideNums=808080&dayLabels=808080"/>
+<img width="74%" src="https://streak-stats.demolab.com?user=prem-raichura&hide_border=true&background=00000000&stroke=808080&ring=B45309&fire=B45309&currStreakLabel=B45309&sideLabels=808080&dates=808080&currStreakNum=808080&sideNums=808080&dayLabels=808080"/>
 
 <br><br>
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=prem-raichura&custom_title=Contribution%20Activity&bg_color=00000000&color=B45309&line=B45309&point=808080&area=true&area_color=B45309&hide_border=true"/>
+<img width="92%" src="https://ghchart.rshah.org/B45309/prem-raichura" alt="Contribution Activity"/>
 
 </div>
 
