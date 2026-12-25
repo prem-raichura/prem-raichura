@@ -1,171 +1,38 @@
-<div align="center">
+<p><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/hero-dark-phone.svg"><source media="(max-width: 600px)" srcset="asset/hero-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="asset/hero-dark.svg"><img src="asset/hero.svg" alt="Prem Raichura. Full-stack developer, AI/ML researcher, DevOps and MLOps. Computer engineering undergrad turning research into production: computer vision, multimodal AI, and the pipelines that ship them."></picture></p>
 
-<img src="asset/hero.svg" width="780" alt="Prem Raichura" />
+<p><a href="https://premraichura.me"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/link-portfolio-dark-phone.svg" width="49.99%"><source media="(max-width: 600px)" srcset="asset/link-portfolio-phone.svg" width="49.99%"><source media="(prefers-color-scheme: dark)" srcset="asset/link-portfolio-dark.svg" width="24.99%"><img src="asset/link-portfolio.svg" width="24.99%" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/prem-raichura"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/link-linkedin-dark-phone.svg" width="49.99%"><source media="(max-width: 600px)" srcset="asset/link-linkedin-phone.svg" width="49.99%"><source media="(prefers-color-scheme: dark)" srcset="asset/link-linkedin-dark.svg" width="24.99%"><img src="asset/link-linkedin.svg" width="24.99%" alt="LinkedIn"></picture></a><a href="https://orcid.org/0009-0000-4289-1276"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/link-orcid-dark-phone.svg" width="49.99%"><source media="(max-width: 600px)" srcset="asset/link-orcid-phone.svg" width="49.99%"><source media="(prefers-color-scheme: dark)" srcset="asset/link-orcid-dark.svg" width="24.99%"><img src="asset/link-orcid.svg" width="24.99%" alt="ORCID"></picture></a><a href="mailto:premraichura7@gmail.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/link-email-dark-phone.svg" width="49.99%"><source media="(max-width: 600px)" srcset="asset/link-email-phone.svg" width="49.99%"><source media="(prefers-color-scheme: dark)" srcset="asset/link-email-dark.svg" width="24.99%"><img src="asset/link-email.svg" width="24.99%" alt="Email"></picture></a></p>
 
-<br><br>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-research-dark.svg"><img src="asset/h-research.svg" alt="Research"></picture></h3>
 
-**`shipping research into production`**
+<p><a href="https://ieeexplore.ieee.org/document/11822839"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cover-samvaad-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cover-samvaad-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cover-samvaad-dark.svg" width="33.33%"><img src="asset/cover-samvaad.svg" width="33.33%" alt="SecureSamvaad: A Multimodal Fusion Approach For Real-Time Telecom Fraud Detection. Published, CICON 2026, IEEE Xplore. First author."></picture></a><a href="https://ieeexplore.ieee.org/document/11823076"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cover-securepark-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cover-securepark-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cover-securepark-dark.svg" width="33.33%"><img src="asset/cover-securepark.svg" width="33.33%" alt="SecurePark: Real Time Edge AI and IOT Based Vehicle Parking Ecosystem. Published, CICON 2026, IEEE Xplore. Co-author."></picture></a><a href="https://ieeexplore.ieee.org/document/11203522"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cover-trafficeye-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cover-trafficeye-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cover-trafficeye-dark.svg" width="33.33%"><img src="asset/cover-trafficeye.svg" width="33.33%" alt="TrafficEye: Intelligent Traffic Optimization Using Deep Learning Approach. Published, AIMV 2025, IEEE Xplore. Co-author."></picture></a><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cover-msmfa-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cover-msmfa-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cover-msmfa-dark.svg" width="33.33%"><img src="asset/cover-msmfa.svg" width="33.33%" alt="MSMFA: Multiscale Morphology Feature Attention For Glioblastoma Brain Tumor Classification. Accepted, AISIGHSD 2026."></picture><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cover-pharmaadr-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cover-pharmaadr-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cover-pharmaadr-dark.svg" width="33.33%"><img src="asset/cover-pharmaadr.svg" width="33.33%" alt="PharmaADR-AI: Explainable Ensemble ML for Opioid Adverse Drug Reaction Prediction. Under review, Computational Toxicology."></picture><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cover-deepfake-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cover-deepfake-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cover-deepfake-dark.svg" width="33.33%"><img src="asset/cover-deepfake.svg" width="33.33%" alt="Face-Swapping Deepfake Detection: A Survey and Case-Based Analysis. Under review, Multimedia Tools and Applications."></picture></p>
 
-<sub>Computer vision &nbsp;·&nbsp; Multimodal AI &nbsp;·&nbsp; MLOps</sub>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-experience-dark.svg"><img src="asset/h-experience.svg" alt="Experience"></picture></h3>
 
-<br>
+<p><a href="https://drive.google.com/file/d/1zCwhG2JUMpTN7D99G_X_sXybMJ3jhwL1/view?usp=drive_link"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/experience-dark-phone.svg"><source media="(max-width: 600px)" srcset="asset/experience-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="asset/experience-dark.svg"><img src="asset/experience.svg" alt="DevOps and Backend Developer Intern, Institute for Plasma Research, Gandhinagar. An aided institute of the Department of Atomic Energy, Government of India. Dec 2025 to Apr 2026. View internship certificate."></picture></a></p>
 
-<a href="https://premraichura.me">Portfolio</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/prem-raichura">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://orcid.org/0009-0000-4289-1276">ORCID</a> &nbsp;·&nbsp;
-<a href="mailto:premraichura7@gmail.com">Email</a>
+- Compared ERPNext, Odoo and Dolibarr on architecture, scalability, modules and integration to pick the ERP.
+- Containerised and deployed ERPNext on Ubuntu with Docker and MariaDB.
+- Built HRMS, attendance, shift management, email notifications and role-based access control.
+- Built real-time attendance dashboards and resolved Docker networking and MariaDB permission issues.
 
-</div>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-projects-dark.svg"><img src="asset/h-projects.svg" alt="Projects"></picture></h3>
 
-<br>
+<p><a href="https://github.com/prem-raichura/Mac-Widgets"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/project-widgets-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/project-widgets-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/project-widgets-dark.svg" width="33.33%"><img src="asset/project-widgets.svg" width="33.33%" alt="MAC Widgets. Native macOS app for goals, habits, GitHub activity, music and weather. 23 widgets, free and open source."></picture></a><a href="https://github.com/prem-raichura/SheetWatch"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/project-sheetwatch-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/project-sheetwatch-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/project-sheetwatch-dark.svg" width="33.33%"><img src="asset/project-sheetwatch.svg" width="33.33%" alt="SheetWatch. Watches your Google Sheets and alerts you when a cell changes. Live at sheetwatch.app."></picture></a><a href="https://github.com/prem-raichura/ERPNext-Setup"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/project-erpnext-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/project-erpnext-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/project-erpnext-dark.svg" width="33.33%"><img src="asset/project-erpnext.svg" width="33.33%" alt="ERPNext Setup. Docker setup and guide for ERPNext with HRMS on Windows and Ubuntu. 10 services, one compose file."></picture></a><a href="https://github.com/prem-raichura/Vehicle-Density-and-Detection-App"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/project-density-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/project-density-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/project-density-dark.svg" width="33.33%"><img src="asset/project-density.svg" width="33.33%" alt="Vehicle Density and Detection. Real-time traffic monitor using YOLOv5su on IITM-HeTra. 71% accuracy, 1.4 ms inference."></picture></a><a href="https://github.com/prem-raichura/Prompt-Injection-Prevention"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/project-prompt-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/project-prompt-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/project-prompt-dark.svg" width="33.33%"><img src="asset/project-prompt.svg" width="33.33%" alt="Prompt Injection Prevention. Rules plus a Vision Transformer that catch unsafe prompts. 98.32% accuracy."></picture></a><a href="https://github.com/prem-raichura/Portfolio.admin"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/project-portos-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/project-portos-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/project-portos-dark.svg" width="33.33%"><img src="asset/project-portos.svg" width="33.33%" alt="PortOS. Portfolio platform backend: Docker, Prisma, Redis, BullMQ, JWT."></picture></a></p>
 
----
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-recognition-dark.svg"><img src="asset/h-recognition.svg" alt="Recognition"></picture></h3>
 
-<br>
+<p><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/recognition-dark-phone.svg"><source media="(max-width: 600px)" srcset="asset/recognition-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="asset/recognition-dark.svg"><img src="asset/recognition.svg" alt="Finalist, ANRF AISEHack 2026. Fine-tuned IBM Prithvi-100M for satellite flood detection (0.703). Finalist, InnovAItion 2026. EDITH, AI medical imaging for early disease detection. Research grant, KSV. ₹69,017 for SecurePark."></picture></p>
 
-## Selected Publications
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-certificates-dark.svg"><img src="asset/h-certificates.svg" alt="Certificates"></picture></h3>
 
-<br>
+<p><a href="https://drive.google.com/file/d/1IifLmQcEEblyv0XJfWvPhMn-Tv-UGl4P/view?usp=drive_link"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cert-azure-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cert-azure-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cert-azure-dark.svg" width="49.99%"><img src="asset/cert-azure.svg" width="49.99%" alt="Microsoft Certified: Azure Fundamentals. Microsoft, September 2026. View certificate."></picture></a><a href="https://drive.google.com/file/d/1VFrMLVmOFxsXUAf-TMaVpvPmVhJnfWGp/view?usp=drive_link"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/cert-cicon-dark-phone.svg" width="100%"><source media="(max-width: 600px)" srcset="asset/cert-cicon-phone.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="asset/cert-cicon-dark.svg" width="49.99%"><img src="asset/cert-cicon.svg" width="49.99%" alt="Paper presentation, SecureSamvaad. CICON 2026, October 2026. View certificate."></picture></a></p>
 
-**[1]** &nbsp; Z. Vachhani, R. Thakar, C. Padh, **P. Raichura**, H. Trivedi, *"TrafficEye: Intelligent Traffic Optimization Using Deep Learning Approach,"* in **[IEEE AIMV](https://ieeexplore.ieee.org/document/11203522)**, 2025. &nbsp; <sub>_published_</sub>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-stack-dark.svg"><img src="asset/h-stack.svg" alt="Stack"></picture></h3>
 
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; YOLOv5s on the IITM-HeTra dataset.</sub>
+<p><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="asset/stack-dark-phone.svg"><source media="(max-width: 600px)" srcset="asset/stack-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="asset/stack-dark.svg"><img src="asset/stack.svg" alt="Frontend: React, React Native, Vite, Tailwind CSS. Backend: FastAPI, Node.js, Express, Django, Flask, Laravel, REST APIs. AI and ML: PyTorch, TensorFlow, Keras, OpenCV, scikit-learn, YOLO, Vision Transformers. Languages: Python, TypeScript, JavaScript, C++, Java, SQL, PHP, Bash. Infrastructure and data: Docker, Linux, Git, CI/CD, MySQL, PostgreSQL, MongoDB, Redis."></picture></p>
 
-<br>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="asset/h-github-dark.svg"><img src="asset/h-github.svg" alt="GitHub"></picture></h3>
 
-**[2]** &nbsp; **P. Raichura**, C. Padh, H. Trivedi, *"SecureSamvaad: A Multimodal Fusion Approach For Real-Time Telecom Fraud Detection,"* in **[IEEE CICON](https://ieeexplore.ieee.org/document/11822839)**, 2026. &nbsp; <sub>_published_</sub>
+<p><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://streak-stats.demolab.com?user=prem-raichura&amp;hide_border=true&amp;border_radius=3&amp;card_width=400&amp;disable_animations=true&amp;background=294655&amp;stroke=9ABBC8&amp;ring=9ABBC8&amp;fire=9ABBC8&amp;currStreakNum=EFE7D5&amp;sideNums=EFE7D5&amp;currStreakLabel=EFE7D5&amp;sideLabels=EFE7D5&amp;dates=BCCBD0"><source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com?user=prem-raichura&amp;hide_border=true&amp;border_radius=3&amp;card_width=400&amp;disable_animations=true&amp;background=BFD8E3&amp;stroke=3E6A7F&amp;ring=3E6A7F&amp;fire=3E6A7F&amp;currStreakNum=1F3B49&amp;sideNums=1F3B49&amp;currStreakLabel=1F3B49&amp;sideLabels=1F3B49&amp;dates=38525F"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=prem-raichura&amp;hide_border=true&amp;border_radius=3&amp;card_width=846&amp;disable_animations=true&amp;background=294655&amp;stroke=9ABBC8&amp;ring=9ABBC8&amp;fire=9ABBC8&amp;currStreakNum=EFE7D5&amp;sideNums=EFE7D5&amp;currStreakLabel=EFE7D5&amp;sideLabels=EFE7D5&amp;dates=BCCBD0"><img src="https://streak-stats.demolab.com?user=prem-raichura&amp;hide_border=true&amp;border_radius=3&amp;card_width=846&amp;disable_animations=true&amp;background=BFD8E3&amp;stroke=3E6A7F&amp;ring=3E6A7F&amp;fire=3E6A7F&amp;currStreakNum=1F3B49&amp;sideNums=1F3B49&amp;currStreakLabel=1F3B49&amp;sideLabels=1F3B49&amp;dates=38525F" alt="Contribution streak"></picture> <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://github-readme-stats.vercel.app/api?username=prem-raichura&amp;show_icons=true&amp;hide_rank=true&amp;hide=issues&amp;line_height=24&amp;custom_title=GitHub+stats&amp;bg_color=203743&amp;title_color=EFE7D5&amp;text_color=BCCBD0&amp;icon_color=9ABBC8&amp;hide_border=true&amp;border_radius=3&amp;card_width=419&amp;disable_animations=true" width="100%"><source media="(max-width: 600px)" srcset="https://github-readme-stats.vercel.app/api?username=prem-raichura&amp;show_icons=true&amp;hide_rank=true&amp;hide=issues&amp;line_height=24&amp;custom_title=GitHub+stats&amp;bg_color=F3E9D2&amp;title_color=1F3B49&amp;text_color=38525F&amp;icon_color=3E6A7F&amp;hide_border=true&amp;border_radius=3&amp;card_width=419&amp;disable_animations=true" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=prem-raichura&amp;show_icons=true&amp;hide_rank=true&amp;hide=issues&amp;line_height=24&amp;custom_title=GitHub+stats&amp;bg_color=203743&amp;title_color=EFE7D5&amp;text_color=BCCBD0&amp;icon_color=9ABBC8&amp;hide_border=true&amp;border_radius=3&amp;card_width=419&amp;disable_animations=true" width="48.99%"><img src="https://github-readme-stats.vercel.app/api?username=prem-raichura&amp;show_icons=true&amp;hide_rank=true&amp;hide=issues&amp;line_height=24&amp;custom_title=GitHub+stats&amp;bg_color=F3E9D2&amp;title_color=1F3B49&amp;text_color=38525F&amp;icon_color=3E6A7F&amp;hide_border=true&amp;border_radius=3&amp;card_width=419&amp;disable_animations=true" width="48.99%" alt="GitHub stats"></picture><picture><source media="(max-width: 600px)" srcset="asset/gap.svg" width="0"><img src="asset/gap.svg" width="2%" alt=""></picture><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=prem-raichura&amp;layout=compact&amp;langs_count=8&amp;hide_progress=true&amp;custom_title=Top+languages&amp;bg_color=203743&amp;title_color=EFE7D5&amp;text_color=BCCBD0&amp;icon_color=9ABBC8&amp;hide_border=true&amp;border_radius=3&amp;card_width=320&amp;disable_animations=true" width="100%"><source media="(max-width: 600px)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=prem-raichura&amp;layout=compact&amp;langs_count=8&amp;hide_progress=true&amp;custom_title=Top+languages&amp;bg_color=F3E9D2&amp;title_color=1F3B49&amp;text_color=38525F&amp;icon_color=3E6A7F&amp;hide_border=true&amp;border_radius=3&amp;card_width=320&amp;disable_animations=true" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=prem-raichura&amp;layout=compact&amp;langs_count=8&amp;hide_progress=true&amp;custom_title=Top+languages&amp;bg_color=203743&amp;title_color=EFE7D5&amp;text_color=BCCBD0&amp;icon_color=9ABBC8&amp;hide_border=true&amp;border_radius=3&amp;card_width=419&amp;disable_animations=true" width="48.99%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prem-raichura&amp;layout=compact&amp;langs_count=8&amp;hide_progress=true&amp;custom_title=Top+languages&amp;bg_color=F3E9D2&amp;title_color=1F3B49&amp;text_color=38525F&amp;icon_color=3E6A7F&amp;hide_border=true&amp;border_radius=3&amp;card_width=419&amp;disable_animations=true" width="48.99%" alt="Top languages"></picture></p>
 
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Multimodal ML, false-positive reduction.</sub>
-
-<br>
-
-**[3]** &nbsp; P. Kumar, C. Padh, **P. Raichura**, D. Darji, H. Bhatt, K. Darji, H. Trivedi, *"SecurePark: Real Time Edge AI and IOT Based Vehicle Parking Ecosystem,"* in **[IEEE CICON](https://ieeexplore.ieee.org/document/11823076)**, 2026. &nbsp; <sub>_published_</sub>
-
-<sub>&nbsp;&nbsp;&nbsp;&nbsp; Edge AI, IoT, smart-parking architecture.</sub>
-
-<br>
-
-**[4]** &nbsp; *"MSMFA: Multiscale Morphology Feature Attention For Glioblastoma Brain Tumor Classification,"* in **AISIGHSD**, 2026. &nbsp; <sub>_accepted_</sub>
-
-<br>
-
-**[5]** &nbsp; *"PharmaADR-AI: Explainable Ensemble ML for Opioid Adverse Drug Reaction Prediction,"* **Computational Toxicology**. &nbsp; <sub>_under review_</sub>
-
-<br>
-
-**[6]** &nbsp; *"Face-Swapping Deepfake Detection: A Survey & Case-Based Analysis,"* **Multimedia Tools and Applications**. &nbsp; <sub>_under review_</sub>
-
-<br>
-
----
-
-<br>
-
-## Experience
-
-<br>
-
-> ### DevOps & Backend Developer Intern
->
-> **Institute for Plasma Research** &nbsp;·&nbsp; Gandhinagar, India<br>
-> <sub>Dec 2025 → Apr 2026 &nbsp;·&nbsp; Govt. of India · Dept. of Atomic Energy</sub>
->
-> Benchmarked and deployed enterprise ERP (ERPNext, Docker, MariaDB) on Ubuntu. Built HRMS, attendance dashboards, shift management, and role-based access control. Shipped real-time check-in and monitoring analytics.
->
-> [verified certificate →](https://drive.google.com/file/d/1zCwhG2JUMpTN7D99G_X_sXybMJ3jhwL1/view?usp=drive_link)
-
-<br>
-
----
-
-<br>
-
-## Engineering
-
-<br>
-
-- **Vehicle Density & Detection** &nbsp;·&nbsp; real-time traffic monitor, YOLOv5su on IITM-HeTra, **71% accuracy at 1.4 ms** inference &nbsp;·&nbsp; [repo](https://github.com/prem-raichura/Vehicle-Density-and-Detection-App)
-- **Prompt Injection Prevention** &nbsp;·&nbsp; hybrid rule + Vision Transformer AI-safety framework, **98.32% accuracy** &nbsp;·&nbsp; [repo](https://github.com/prem-raichura/Prompt-Injection-Prevention)
-- **PortOS** &nbsp;·&nbsp; production portfolio platform with Docker, Prisma, Redis, BullMQ and JWT &nbsp;·&nbsp; [repo](https://github.com/prem-raichura/Portfolio.admin)
-
-<br>
-
----
-
-<br>
-
-## Certificates
-
-<br>
-
-&nbsp;&nbsp; → &nbsp; [**Microsoft Certified: Azure Fundamentals**](https://drive.google.com/file/d/1IifLmQcEEblyv0XJfWvPhMn-Tv-UGl4P/view?usp=drive_link) &nbsp;·&nbsp; <sub>Microsoft · 2026</sub>
-
-&nbsp;&nbsp; → &nbsp; [**Presenter — SecureSamvaad**](https://drive.google.com/file/d/1VFrMLVmOFxsXUAf-TMaVpvPmVhJnfWGp/view?usp=drive_link) &nbsp;·&nbsp; <sub>CICON 2026 · IEEE</sub>
-
-<br>
-
----
-
-<br>
-
-## Recognition
-
-<br>
-
-&nbsp;&nbsp; → &nbsp; **Finalist** &nbsp;·&nbsp; ANRF AISEHack 2026 &nbsp;·&nbsp; <sub>fine-tuned IBM Prithvi-100M for satellite flood detection (0.703)</sub>
-
-&nbsp;&nbsp; → &nbsp; **Finalist** &nbsp;·&nbsp; InnovAItion 2026 &nbsp;·&nbsp; <sub>EDITH — AI medical-imaging for early disease detection</sub>
-
-&nbsp;&nbsp; → &nbsp; **Research Grant** &nbsp;·&nbsp; KSV ₹69,017 &nbsp;·&nbsp; <sub>for SecurePark (Edge AI · CV · IoT)</sub>
-
-<br>
-
----
-
-<br>
-
-## Stack
-
-<br>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,fastapi,django,react,ts,nodejs,docker,linux,postgres,redis,git,bash&theme=dark&perline=8" />
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=prem-raichura&show_icons=true&hide_title=true&hide_border=true&count_private=true&hide_rank=true&bg_color=00000000&icon_color=EAD7B7&text_color=A89F91&title_color=EAD7B7" />
-&nbsp;
-<img height="155" src="https://streak-stats.demolab.com?user=prem-raichura&hide_border=true&background=00000000&stroke=A89F91&ring=EAD7B7&fire=EAD7B7&currStreakLabel=EAD7B7&sideLabels=A89F91&dates=A89F91&currStreakNum=A89F91&sideNums=A89F91&dayLabels=A89F91" />
-
-<br><br>
-
-<img width="96%" src="https://ghchart.rshah.org/EAD7B7/prem-raichura" alt="contribution heatmap" />
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-
-<sub>Open to research collaboration and full-stack / ML engineering roles.</sub>
-
-<sub><a href="mailto:premraichura7@gmail.com">premraichura7@gmail.com</a></sub>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=prem-raichura&color=EAD7B7&style=flat&label=PROFILE+VIEWS" />
-
-</div>
+Open to research collaboration and full-stack or ML engineering roles. Write to [premraichura7@gmail.com](mailto:premraichura7@gmail.com).
