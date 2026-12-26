@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 195" width="846" height="195" role="img" aria-label="1,858 contributions. Current streak 25 days, Dec 2 - Dec 26. Longest streak 37 days, May 23 - Jun 28." font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+<rect x=".5" y=".5" width="845" height="194" rx="3" fill="#294655"/>
+<mask id="m"><rect width="846" height="195" fill="#fff"/><ellipse cx="423" cy="32" rx="13" ry="18"/></mask>
+<path d="M282 28V170M564 28V170" stroke="#9ABBC8" stroke-linecap="square"/>
+<text x="141" y="80" text-anchor="middle" fill="#EFE7D5" font-weight="700" font-size="28">1,858</text>
+<text x="141" y="116" text-anchor="middle" fill="#EFE7D5" font-weight="400" font-size="14">Total Contributions</text>
+<text x="141" y="146" text-anchor="middle" fill="#BCCBD0" font-weight="400" font-size="12">Sep 21, 2024 - Present</text>
+<circle cx="423" cy="71" r="40" fill="none" stroke="#9ABBC8" stroke-width="5" mask="url(#m)"/>
+<path transform="translate(423 19.5)" d="M1.5.67S2.24 3.32 2.24 5.47C2.24 7.53.89 9.2-1.17 9.2-3.23 9.2-4.79 7.53-4.79 5.47L-4.76 5.11C-6.78 7.51-8 10.62-8 13.99-8 18.41-4.42 22 0 22 4.42 22 8 18.41 8 13.99 8 8.6 5.41 3.79 1.5.67ZM-.29 19C-2.07 19-3.51 17.6-3.51 15.86-3.51 14.24-2.46 13.1-.7 12.74 1.07 12.38 2.9 11.53 3.92 10.16 4.31 11.45 4.51 12.81 4.51 14.2 4.51 16.85 2.36 19-.29 19Z" fill="#9ABBC8"/>
+<text x="423" y="80" text-anchor="middle" fill="#EFE7D5" font-weight="700" font-size="28">25</text>
+<text x="423" y="140" text-anchor="middle" fill="#EFE7D5" font-weight="700" font-size="14">Current Streak</text>
+<text x="423" y="166" text-anchor="middle" fill="#BCCBD0" font-weight="400" font-size="12">Dec 2 - Dec 26</text>
+<text x="705" y="80" text-anchor="middle" fill="#EFE7D5" font-weight="700" font-size="28">37</text>
+<text x="705" y="116" text-anchor="middle" fill="#EFE7D5" font-weight="400" font-size="14">Longest Streak</text>
+<text x="705" y="146" text-anchor="middle" fill="#BCCBD0" font-weight="400" font-size="12">May 23 - Jun 28</text>
+</svg>
