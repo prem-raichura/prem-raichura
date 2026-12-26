@@ -1,0 +1,50 @@
+# Redraws the streak, stats and languages cards in the README from GitHub's own data.
+# Outside card services go down or are cached for days; files in this repository only for about five minutes.
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      # Optional: a repository secret named CARDS_TOKEN that can read private repositories
+      # also counts private stars, pull requests, repositories and languages.
+      - name: Draw the cards
+        env:
+          GH_TOKEN: ${{ secrets.CARDS_TOKEN || github.token }}
+          COUNT_PRIVATE: ${{ secrets.CARDS_TOKEN != '' }}
+        run: python3 .github/cards.py out
+
+      # The cards live alone on the "cards" branch, always as one commit, so main stays free of automatic commits.
+      - name: Publish the cards if they changed
+        env:
+          GIT_AUTHOR_NAME: Prem Raichura
+          GIT_AUTHOR_EMAIL: premraichura7@gmail.com
+          GIT_COMMITTER_NAME: Prem Raichura
+          GIT_COMMITTER_EMAIL: premraichura7@gmail.com
+        run: |
+          set -euo pipefail
+          tree=$(for f in out/*.svg; do
+            printf '100644 blob %s\t%s\n' "$(git hash-object -w "$f")" "$(basename "$f")"
+          done | git mktree)
+          if git fetch -q --depth=1 origin cards && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            echo "Cards unchanged"
+            exit 0
+          fi
+          git push -q --force origin "$(git commit-tree "$tree" -m "Update profile cards"):refs/heads/cards"
+          echo "Cards updated"
