@@ -1,4 +1,4 @@
-"""Draw the streak, stats and languages cards from GitHub's own data.
+"""Draw the streak, stats, languages and profile views cards for the README.
 
 Usage: GH_TOKEN=... [COUNT_PRIVATE=true] python3 .github/cards.py OUTPUT_FOLDER
 Run by .github/workflows/cards.yml. Any API problem stops the run, so the last good cards stay up.
@@ -6,17 +6,23 @@ Run by .github/workflows/cards.yml. Any API problem stops the run, so the last g
 Contributions always count public and private work together. Stars, pull requests, repositories and
 languages count private work only with COUNT_PRIVATE=true and a token that can see it; names of private
 repositories are never read.
+
+GitHub does not publish profile views. An invisible 1x1 image in the README lets komarev.com count them, and
+this script reads that number; its own reads are not counted.
 """
 import collections
 import datetime as dt
 import json
 import os
+import re
 import sys
 import urllib.request
 from xml.sax.saxutils import escape
 
 LOGIN = "prem-raichura"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+COUNTER = f"https://komarev.com/ghpvc/?username={LOGIN}"
+PUBLISHED = f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/cards/views.svg"
 FONT = "font-family=\"'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif\""
 # background, numbers and titles, other text, lines and icons
 STREAK = {"": ("#BFD8E3", "#1F3B49", "#38525F", "#3E6A7F"), "-dark": ("#294655", "#EFE7D5", "#BCCBD0", "#9ABBC8")}
@@ -24,12 +30,13 @@ PANEL = {"": ("#F3E9D2", "#1F3B49", "#38525F", "#3E6A7F"), "-dark": ("#203743", 
 FIRE = ("M1.5.67S2.24 3.32 2.24 5.47C2.24 7.53.89 9.2-1.17 9.2-3.23 9.2-4.79 7.53-4.79 5.47L-4.76 5.11C-6.78 7.51-8 10.62-8 13.99"
         "-8 18.41-4.42 22 0 22 4.42 22 8 18.41 8 13.99 8 8.6 5.41 3.79 1.5.67ZM-.29 19C-2.07 19-3.51 17.6-3.51 15.86"
         "-3.51 14.24-2.46 13.1-.7 12.74 1.07 12.38 2.9 11.53 3.92 10.16 4.31 11.45 4.51 12.81 4.51 14.2 4.51 16.85 2.36 19-.29 19Z")
-# GitHub's Octicons: star, history, git-pull-request, repo
+# GitHub's Octicons: star, history, git-pull-request, repo, eye
 ICONS = {
     "stars": "M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z",
     "year": "M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z",
     "pulls": "M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z",
     "repos": "M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z",
+    "views": "M1.679 7.932c.412-.621 1.242-1.75 2.366-2.717C5.175 4.242 6.527 3.5 8 3.5c1.473 0 2.824.742 3.955 1.715 1.124.967 1.954 2.096 2.366 2.717a.119.119 0 010 .136c-.412.621-1.242 1.75-2.366 2.717C10.825 11.758 9.473 12.5 8 12.5c-1.473 0-2.824-.742-3.955-1.715C2.92 9.818 2.09 8.69 1.679 8.068a.119.119 0 010-.136zM8 2c-1.981 0-3.67.992-4.933 2.078C1.797 5.169.88 6.423.43 7.1a1.619 1.619 0 000 1.798c.45.678 1.367 1.932 2.637 3.024C4.329 13.008 6.019 14 8 14c1.981 0 3.67-.992 4.933-2.078 1.27-1.091 2.187-2.345 2.637-3.023a1.619 1.619 0 000-1.798c-.45-.678-1.367-1.932-2.637-3.023C11.671 2.992 9.981 2 8 2zm0 8a2 2 0 100-4 2 2 0 000 4z",
 }
 # The label says so whenever a number leaves private work out.
 LABELS = {
@@ -47,6 +54,21 @@ def ask(query):
     if answer.get("errors"):
         raise RuntimeError(answer["errors"])
     return answer["data"]
+
+
+def page(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "profile-cards"})
+    with urllib.request.urlopen(request, timeout=15) as response:
+        return response.read().decode()
+
+
+def views():
+    """Profile views so far. If the counter is down, the number on the last published card, so the other cards still update."""
+    try:
+        return int(re.findall(r">([\d,]+)</text>", page(COUNTER))[-1].replace(",", ""))
+    except (OSError, IndexError) as problem:
+        print(f"::warning::View counter not readable ({problem!r}), keeping the last number")
+        return int(re.search(r"Profile views: ([\d,]+)\.", page(PUBLISHED))[1].replace(",", ""))
 
 
 def calendar(years):
@@ -189,7 +211,17 @@ def languages_card(langs, width, colours):
     return frame(width, 165, back, "Top languages. " + ", ".join(f"{n} {p:.1f}%" for n, _, p in langs) + ".", body)
 
 
-def cards(s, stats, langs, today, private=False):
+def views_card(count, width, colours):
+    back, ink, _, line = colours
+    # Icon, number and label sit in one centred row; the width is a close estimate.
+    left = (width - (34 + 14.5 * len(f"{count:,}") + 10 + 88)) / 2
+    return frame(width, 64, back, f"Profile views: {count:,}.", [
+        f'<path transform="translate({left:g} 20) scale(1.5)" fill="{line}" fill-rule="evenodd" d="{ICONS["views"]}"/>',
+        f'<text x="{left + 34:g}" y="41" fill="{ink}"><tspan font-size="26" font-weight="700">{count:,}</tspan>'
+        f'<tspan dx="10" font-size="14">Profile views</tspan></text>'])
+
+
+def cards(s, stats, langs, today, private=False, views=0):
     out = {}
     for theme in STREAK:
         out[f"streak{theme}.svg"] = streak_card(s, today, 846, STREAK[theme])
@@ -197,15 +229,17 @@ def cards(s, stats, langs, today, private=False):
         out[f"stats{theme}.svg"] = stats_card(stats, LABELS[private], PANEL[theme])
         out[f"languages{theme}.svg"] = languages_card(langs, 419, PANEL[theme])
         out[f"languages{theme}-phone.svg"] = languages_card(langs, 300, PANEL[theme])
+        out[f"views{theme}.svg"] = views_card(views, 846, STREAK[theme])
+        out[f"views{theme}-phone.svg"] = views_card(views, 400, STREAK[theme])
     return out
 
 
 if __name__ == "__main__":
     now, count_private = dt.datetime.now(IST).date(), os.environ.get("COUNT_PRIVATE") == "true"
     years, numbers, repositories = profile(count_private)
-    streak, top = summary(calendar(years), now), languages(repositories)
+    streak, top, seen = summary(calendar(years), now), languages(repositories), views()
     os.makedirs(sys.argv[1], exist_ok=True)
-    for name, svg in cards(streak, numbers, top, now, count_private).items():
+    for name, svg in cards(streak, numbers, top, now, count_private, seen).items():
         with open(os.path.join(sys.argv[1], name), "w", encoding="utf-8") as f:
             f.write(svg)
-    print({k: str(v) for k, v in streak.items()}, numbers, [(n, round(p, 1)) for n, _, p in top], sep="\n")
+    print({k: str(v) for k, v in streak.items()}, numbers, [(n, round(p, 1)) for n, _, p in top], f"views {seen}", sep="\n")
